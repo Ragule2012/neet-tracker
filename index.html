@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NEET PG Tracker PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>PG 2026 Tracker</h1>
+
+<div class="card">
+  <h2 id="daysLeft"></h2>
+  <h3 id="phase"></h3>
+</div>
+
+<div class="card">
+  <h3>Progress</h3>
+  <div class="progress-bar">
+    <div id="progressFill"></div>
+  </div>
+  <p id="progressText"></p>
+</div>
+
+<div class="card">
+  <h3>🔥 Streak</h3>
+  <p id="streak"></p>
+</div>
+
+<div class="card">
+  <h3>📊 Weak Subject</h3>
+  <p id="weakSubject"></p>
+</div>
+
+<div class="card">
+  <h3>📅 Today Plan</h3>
+  <div id="todayPlan"></div>
+  <button onclick="markDayComplete()">Mark Day Complete</button>
+</div>
+
+<div class="card">
+  <h3>Tasks</h3>
+  <ul id="taskList"></ul>
+</div>
+
+<script src="app.js"></script>
+<h1>PG 2026 Tracker</h1>
+
+<div id="dashboard" class="tab active"></div>
+<div id="analytics" class="tab"></div>
+
+<div class="bottom-nav">
+  <button onclick="showTab('dashboard')">🏠 Home</button>
+  <button onclick="showTab('analytics')">📊 Analytics</button>
+</div>
+
+</body>
+
+<div class="card">
+  <h3>🧠 MCQ Tracker</h3>
+  <input type="number" id="mcqTotal" placeholder="Total Questions">
+  <input type="number" id="mcqCorrect" placeholder="Correct Answers">
+  <button onclick="saveMCQ()">Save</button>
+  <p id="mcqAccuracy"></p>
+</div>
+
+<div class="card">
+  <h3>🎯 Rank Predictor</h3>
+  <p id="rankPrediction"></p>
+</div>
+</html>
+<link rel="manifest" href="manifest.json">
+<div class="container">
+  <!-- ALL YOUR CARDS HERE -->
+</div>
+<body>
+
+<h1>PG 2026 Tracker</h1>
+
+<div class="container">
+
+  <!-- all your existing cards -->
+
+</div>
+
+<script src="app.js"></script>
+</body>
+<div class="card">
+  <h2 id="daysLeft"></h2>
+  <span class="badge" id="phase"></span>
+</div>
